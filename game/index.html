@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEBOUND — A Card Duel of the Drowned Sky</title>
+<meta name="description" content="TIDEBOUND is an original lane-based card game: four sky-courts, 58 cards, three lanes, eight rival duelists and a seven-duel roguelite expedition. Plays offline from static files.">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<div id="stage-wrap">
+  <div id="stage">
+    <!-- Title screen: court, mode and difficulty selection (built by screens.js) -->
+    <section id="title-screen" class="screen"></section>
+
+    <!-- Battle table: heroes, three lanes, hand, and the chronicle rail -->
+    <section id="battle-screen" class="screen">
+      <div id="battle-main">
+        <div id="enemy-row" class="hero-row"></div>
+        <div id="lanes"></div>
+        <div id="player-row" class="hero-row"></div>
+        <div id="hint-bar"></div>
+        <div id="turn-banner"></div>
+        <div id="card-preview"></div>
+      </div>
+      <aside id="battle-rail">
+        <div>
+          <div class="rail-title" id="rail-title">Expedition</div>
+          <div class="ladder-pips" id="ladder-pips"></div>
+          <div class="rail-sub" id="rail-sub"></div>
+        </div>
+        <div>
+          <div class="rail-title">Relics</div>
+          <div class="relic-row" id="relic-row"></div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;min-height:0">
+          <div class="rail-title">Combat Chronicle</div>
+          <div id="combat-log"></div>
+        </div>
+        <div class="rail-buttons">
+          <button class="btn ghost small" id="rail-help">📜 Rules</button>
+          <button class="btn ghost small" id="rail-sound">🔊 Sound</button>
+          <button class="btn ghost small" id="rail-concede">🏳 Concede</button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Victory / defeat screens (built by screens.js) -->
+    <section id="end-screen" class="screen"></section>
+
+    <!-- Overlays -->
+    <div id="mulligan-overlay" class="overlay"></div>
+    <div id="help-overlay" class="overlay"></div>
+
+    <!-- Floating combat text and particles -->
+    <div id="fx-layer"></div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
